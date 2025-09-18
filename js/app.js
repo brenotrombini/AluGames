@@ -12,9 +12,13 @@ function alterarStatus(id) {
         botao.textContent = 'alugar';
     }
     } else {
+         // Confirmação antes de alugar
+        let confirmarAlugar = confirm("tem certeza que deseja alugar esse jogo?"); 
+        if (confirmarAlugar) {
         imagem.classList.add('dashboard__item__img--rented');
         botao.classList.add('dashboard__item__button--return')
         botao.textContent = 'devolver';
+        }
     }
  }
 
